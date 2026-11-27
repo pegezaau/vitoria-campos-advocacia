@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vitória Campos | Advocacia em Serra Talhada/PE</title>
+<meta name="description" content="Advocacia previdenciária, trabalhista e cível em Serra Talhada/PE. Dra. Vitória Campos, OAB/PE 70.755. Atendimento pessoal, com a própria advogada.">
+<meta property="og:title" content="Vitória Campos | Advocacia">
+<meta property="og:description" content="Previdenciário, Trabalhista e Cível em Serra Talhada/PE. OAB/PE 70.755. Fale direto com a advogada pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="foto-vitoria.jpg">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#171310;
+  --ink-2:#221A12;
+  --ivory:#F7F1E5;
+  --cream:#EFE3CC;
+  --paper:#FBF7EE;
+  --gold:#A87F3D;
+  --gold-2:#C6A15B;
+  --tan:#C9AE85;
+  --graf:#3B352C;
+  --line:rgba(168,127,61,.38);
+  --line-soft:rgba(23,19,16,.14);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;color:var(--graf);background:var(--ivory);font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Lora',serif;color:var(--ink);font-weight:600}
+.eyebrow{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-weight:500}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--ivory);padding:15px 30px;border-radius:999px;font-size:15px;font-weight:500;letter-spacing:.04em;transition:.3s;border:1px solid var(--ink)}
+.btn:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn svg{width:19px;height:19px;fill:currentColor;flex:none}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:#fff}
+.btn.gold:hover{background:var(--ink);border-color:var(--ink)}
+.micro{font-size:13.5px;color:#7A7264;margin-top:14px;letter-spacing:.02em}
+
+/* topbar */
+.topbar{background:var(--ink);color:var(--tan);font-size:12.5px;letter-spacing:.18em;text-transform:uppercase}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px}
+.topbar b{color:var(--gold-2);font-weight:500}
+
+/* header */
+header{position:sticky;top:0;z-index:60;background:rgba(247,241,229,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-soft)}
+.head{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;height:78px;gap:20px}
+.brand{display:flex;align-items:center;gap:13px}
+.mono{width:46px;height:46px;background:var(--ink);color:var(--gold-2);border:1px solid var(--gold);border-radius:9px;display:flex;align-items:center;justify-content:center;font-family:'Lora',serif;font-size:18px;letter-spacing:.06em;flex:none}
+.brand .bn{font-family:'Lora',serif;font-size:19px;color:var(--ink);line-height:1.15;font-weight:600}
+.brand .bs{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+nav.mainnav{display:flex;gap:34px}
+nav.mainnav a{font-size:14.5px;letter-spacing:.08em;text-transform:uppercase;font-weight:400;color:var(--graf);position:relative;padding:6px 0}
+nav.mainnav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold);transition:.3s}
+nav.mainnav a:hover{color:var(--ink)}
+nav.mainnav a:hover::after{width:100%}
+.head .cta{justify-self:end}
+.head .btn{padding:11px 22px;font-size:14px}
+.burger{display:none;justify-self:end;background:none;border:0;cursor:pointer;width:44px;height:44px;position:relative}
+.burger span{display:block;width:26px;height:2px;background:var(--ink);margin:6px auto;transition:.3s}
+.mobnav{display:none;border-top:1px solid var(--line-soft);background:var(--ivory);padding:10px 24px 18px}
+.mobnav a{display:block;padding:11px 0;font-size:15px;letter-spacing:.1em;text-transform:uppercase;border-bottom:1px solid var(--line-soft)}
+.mobnav a:last-child{border-bottom:0}
+.mobnav.open{display:block}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(1000px 520px at 85% -10%,#F1E4C8 0%,rgba(241,228,200,0) 60%),var(--ivory)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center;padding:76px 0 84px}
+.hero h1{font-size:clamp(38px,4.6vw,58px);line-height:1.14;margin:20px 0 18px;font-weight:600}
+.hero h1 em{font-style:italic;color:var(--gold);font-weight:500}
+.hero .sub{font-size:19px;font-weight:500;color:var(--ink);line-height:1.5;max-width:520px}
+.hero .lead{font-size:16.5px;margin:14px 0 30px;max-width:500px;color:#5A5347}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.pill{border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:8px 16px;font-size:13px;letter-spacing:.06em;background:rgba(255,255,255,.45)}
+.pill b{color:var(--gold);font-weight:600}
+.hero-panel{background:var(--ink);border-radius:230px 230px 22px 22px;padding:58px 44px 46px;position:relative;color:var(--ivory);box-shadow:0 34px 60px rgba(23,19,16,.22)}
+.hero-panel::after{content:"";position:absolute;inset:13px;border:1px solid rgba(198,161,91,.5);border-radius:216px 216px 15px 15px;pointer-events:none}
+.hero-panel .scales{width:56px;height:56px;margin:0 auto 8px;color:var(--gold-2);display:block}
+.hero-panel h3{color:var(--ivory);text-align:center;font-size:15px;letter-spacing:.34em;text-transform:uppercase;font-family:'Jost',sans-serif;font-weight:500}
+.hp-area{display:flex;align-items:baseline;gap:16px;padding:17px 6px;border-bottom:1px solid rgba(198,161,91,.25)}
+.hp-area:last-of-type{border-bottom:0}
+.hp-area .n{font-family:'Lora',serif;font-style:italic;color:var(--gold-2);font-size:17px;min-width:30px}
+.hp-area .t{font-family:'Lora',serif;font-size:23px;color:var(--ivory);font-weight:500}
+.hp-area .d{margin-left:auto;text-align:right;font-size:13px;color:var(--tan);max-width:150px;line-height:1.45}
+.hero-panel .hp-foot{text-align:center;margin-top:24px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--tan)}
+.hero-panel .hp-foot b{color:var(--gold-2);font-weight:500}
+
+/* faixa */
+.faixa{background:var(--ink);color:var(--ivory)}
+.faixa .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 28px;padding-top:20px;padding-bottom:20px}
+.faixa span{font-size:14px;letter-spacing:.16em;text-transform:uppercase;display:flex;align-items:center;gap:28px}
+.faixa i{color:var(--gold-2);font-style:normal;font-size:11px}
+
+/* sections */
+section{padding:92px 0}
+.sec-head{max-width:680px;margin-bottom:52px}
+.sec-head h2{font-size:clamp(30px,3.4vw,42px);line-height:1.2;margin:14px 0 12px}
+.sec-head h2 em{font-style:italic;color:var(--gold);font-weight:500}
+.sec-head p{font-size:16.5px;color:#5A5347}
+
+/* dor */
+.dor{background:var(--cream)}
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.dor-card{background:var(--paper);border:1px solid var(--line-soft);border-top:3px solid var(--gold);padding:34px 30px;border-radius:6px}
+.dor-card h3{font-size:21px;margin-bottom:10px;line-height:1.3}
+.dor-card p{font-size:15.5px;color:#5A5347}
+.dor-close{margin-top:38px;font-family:'Lora',serif;font-style:italic;font-size:20px;color:var(--ink);text-align:center}
+
+/* areas */
+.area-row{display:grid;grid-template-columns:74px 1fr auto;gap:26px;align-items:center;padding:30px 10px;border-top:1px solid var(--line-soft);transition:.3s}
+.area-row:last-child{border-bottom:1px solid var(--line-soft)}
+.area-row:hover{background:rgba(255,255,255,.55)}
+.area-row .num{font-family:'Lora',serif;font-style:italic;font-size:30px;color:var(--gold)}
+.area-row h3{font-size:23px;margin-bottom:5px}
+.area-row p{font-size:15.5px;color:#5A5347;max-width:640px}
+.area-row .ic{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);flex:none}
+.area-row .ic svg{width:23px;height:23px}
+
+/* sobre */
+.sobre{background:var(--ink);color:#D9CFBB}
+.sobre h2{color:var(--ivory)}
+.sobre .eyebrow{color:var(--gold-2)}
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:center}
+.photo-zone{position:relative;max-width:420px;margin:0 auto;width:100%}
+.arch{border-radius:999px 999px 20px 20px;overflow:hidden;border:1px solid rgba(198,161,91,.65);padding:10px;background:linear-gradient(160deg,rgba(198,161,91,.28),rgba(198,161,91,.05))}
+.arch img{border-radius:999px 999px 14px 14px;width:100%;height:100%;object-fit:cover;aspect-ratio:4/5}
+.fcard{position:absolute;background:var(--ivory);color:var(--ink);border-radius:12px;box-shadow:0 18px 34px rgba(0,0,0,.35);padding:13px 18px;font-size:13px;letter-spacing:.05em}
+.fcard b{display:block;font-family:'Lora',serif;font-size:16.5px;color:var(--ink)}
+.fcard small{color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:10.5px;font-weight:600}
+.fcard.c1{top:52px;left:-38px}
+.fcard.c2{bottom:44px;right:-30px;text-align:right}
+.sobre .quem{font-family:'Lora',serif;font-style:italic;font-size:23px;color:var(--gold-2);margin-bottom:14px}
+.sobre p{font-size:16.5px;margin-bottom:16px;color:#CFC4AC}
+.ficha{margin-top:30px;border-top:1px solid rgba(198,161,91,.3)}
+.ficha .fr{display:flex;justify-content:space-between;gap:20px;padding:13px 2px;border-bottom:1px solid rgba(198,161,91,.3);font-size:15px}
+.ficha .fr span:first-child{color:var(--tan);letter-spacing:.14em;text-transform:uppercase;font-size:12px;padding-top:3px;flex:none}
+.ficha .fr span:last-child{color:var(--ivory);text-align:right;font-weight:400}
+
+/* diferenciais */
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.dif{padding:8px 4px}
+.dif .ic{width:52px;height:52px;border:1px solid var(--line);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--gold);margin-bottom:18px}
+.dif .ic svg{width:25px;height:25px}
+.dif h3{font-size:19.5px;margin-bottom:8px;line-height:1.3}
+.dif p{font-size:15px;color:#5A5347}
+
+/* contato */
+.contato{background:var(--cream)}
+.cont-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:52px;align-items:start}
+.chan{display:flex;gap:16px;align-items:center;background:var(--paper);border:1px solid var(--line-soft);border-radius:10px;padding:20px 22px;margin-bottom:16px;transition:.3s}
+.chan:hover{border-color:var(--gold)}
+.chan .ic{width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--gold-2);display:flex;align-items:center;justify-content:center;flex:none}
+.chan .ic svg{width:23px;height:23px;fill:currentColor}
+.chan .ic svg.ln{fill:none}
+.chan b{font-family:'Lora',serif;font-size:18px;color:var(--ink);display:block}
+.chan small{font-size:14px;color:#7A7264}
+form{background:var(--paper);border:1px solid var(--line-soft);border-radius:12px;padding:36px 34px}
+form h3{font-size:23px;margin-bottom:6px}
+form .fp{font-size:14.5px;color:#7A7264;margin-bottom:22px}
+.frow{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+label{display:block;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink);font-weight:500;margin-bottom:7px}
+input,select,textarea{width:100%;border:1px solid var(--line-soft);background:#fff;border-radius:8px;padding:13px 14px;font-family:'Jost',sans-serif;font-size:15.5px;color:var(--graf);margin-bottom:18px;appearance:none}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--gold);outline-offset:0;border-color:var(--gold)}
+textarea{resize:vertical;min-height:96px}
+form .btn{width:100%;justify-content:center}
+.form-note{font-size:13px;color:#7A7264;text-align:center;margin-top:14px}
+
+/* footer */
+footer{background:var(--ink);color:#CFC4AC;padding:64px 0 34px}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:44px;margin-bottom:44px}
+footer .bn{font-family:'Lora',serif;font-size:23px;color:var(--ivory)}
+footer .bs{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-2)}
+footer p{font-size:14.5px;margin-top:14px;max-width:340px}
+footer h4{font-family:'Jost',sans-serif;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold-2);margin-bottom:18px;font-weight:500}
+footer li{list-style:none;margin-bottom:11px;font-size:15px}
+footer li a:hover{color:var(--gold-2)}
+.foot-base{border-top:1px solid rgba(198,161,91,.28);padding-top:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:13px;color:#9A8F7A}
+
+/* floating */
+.wa-float{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 26px rgba(0,0,0,.28);z-index:80;transition:.3s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){
+  .rv{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+
+/* responsive */
+@media (max-width:1020px){
+  .hero-grid{grid-template-columns:1fr;gap:48px}
+  .hero-panel{max-width:520px}
+  .dor-grid{grid-template-columns:1fr}
+  .dif-grid{grid-template-columns:1fr 1fr}
+  .sobre-grid{grid-template-columns:1fr;gap:56px}
+  .cont-grid{grid-template-columns:1fr}
+}
+@media (max-width:860px){
+  nav.mainnav{display:none}
+  .head .cta{display:none}
+  .burger{display:block}
+  .head{grid-template-columns:1fr auto}
+  section{padding:66px 0}
+  .foot-grid{grid-template-columns:1fr}
+  .fcard.c1{left:-6px}
+  .fcard.c2{right:-6px}
+}
+@media (max-width:560px){
+  .frow{grid-template-columns:1fr}
+  .dif-grid{grid-template-columns:1fr}
+  .area-row{grid-template-columns:52px 1fr;gap:16px}
+  .area-row .ic{display:none}
+  .topbar .wrap{justify-content:center;text-align:center}
+  .topbar .tb-r{display:none}
+  form{padding:28px 22px}
+  .hero-panel{padding:46px 28px 38px}
+  .hp-area .d{display:none}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2m0 18.13h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.25 8.23m4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.78-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28"/></symbol>
+</svg>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>Serra Talhada · Pernambuco</span>
+    <span class="tb-r">OAB/PE <b>70.755</b></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap head">
+    <a class="brand" href="#inicio">
+      <span class="mono">VC</span>
+      <span><span class="bn">Vitória Campos</span><br><span class="bs">Advocacia</span></span>
+    </a>
+    <nav class="mainnav">
+      <a href="#inicio">Início</a>
+      <a href="#areas">Áreas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#atendimento">Atendimento</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <div class="cta">
+      <a class="btn" href="https://wa.me/5587996573744" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>WhatsApp</a>
+    </div>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mobnav" id="mobnav">
+    <a href="#inicio">Início</a>
+    <a href="#areas">Áreas</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#atendimento">Atendimento</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<div class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div class="rv">
+      <p class="eyebrow">Advocacia Previdenciária, Trabalhista e Cível · Serra Talhada/PE</p>
+      <h1>Defesa dos seus direitos com <em>clareza</em> e compromisso.</h1>
+      <p class="sub">Atendimento jurídico pessoal em Serra Talhada/PE, feito diretamente pela Dra. Vitória Campos.</p>
+      <p class="lead">Benefício negado pelo INSS, dúvidas sobre a aposentadoria ou um conflito no trabalho: você pode conversar direto com a advogada, pelo WhatsApp, e entender quais são os próximos passos do seu caso.</p>
+      <a class="btn" href="https://wa.me/5587996573744" target="_blank" rel="noopener"><svg><use href="#wa"/></svg>Falar no WhatsApp</a>
+      <p class="micro">Atendimento mediante agendamento. Suas informações são tratadas com sigilo profissional.</p>
+      <div class="pills">
+        <span class="pill">OAB/PE <b>70.755</b></span>
+        <span class="pill">Serra Talhada/PE</span>
+        <span class="pill">Atendimento pessoal</span>
+      </div>
+    </div>
+    <div class="hero-panel rv">
+      <svg class="scales" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 6v13M8.5 21h7M12 6H5.5M12 6h6.5M5.5 6L3 12.5h5L5.5 6zM18.5 6L16 12.5h5L18.5 6zM2.8 12.5a2.7 2.7 0 0 0 5.4 0M15.8 12.5a2.7 2.7 0 0 0 5.4 0M12 3h0"/></svg>
+      <h3>Áreas de atuação</h3>
+      <div style="margin-top:16px">
+        <div class="hp-area"><span class="n">01</span><span class="t">Previdenciário</span><span class="d">Aposentadorias e benefícios do INSS</span></div>
+        <div class="hp-area"><span class="n">02</span><span class="t">Trabalhista</span><span class="d">Direitos de quem trabalha ou trabalhou</span></div>
+        <div class="hp-area"><span class="n">03</span><span class="t">Cível</span><span class="d">Contratos, cobranças e indenizações</span></div>
+      </div>
+      <p class="hp-foot">Serra Talhada · PE <b>·</b> Atendimento em todo o Brasil</p>
+    </div>
+  </div>
+</div>
+
+<div class="faixa">
+  <div class="wrap">
+    <span>Ética profissional <i>◆</i></span>
+    <span>Atendimento pessoal <i>◆</i></span>
+    <span>Sigilo e confidencialidade <i>◆</i></span>
+    <span>Clareza na orientação</span>
+  </div>
+</div>
+
+<!-- DOR -->
+<section class="dor" id="atendimento">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Você não está sozinho</p>
+      <h2>Quando o problema parece <em>maior</em> do que é</h2>
+      <p>Muita gente chega sem saber por onde começar. O primeiro passo é entender a sua situação com calma, sem juridiquês e sem promessas vazias.</p>
+    </div>
+    <div class="dor-grid">
+      <div class="dor-card rv">
+        <h3>Benefício negado pelo INSS</h3>
+        <p>Receber um não do INSS não é o fim do caminho. É possível entender o motivo da negativa e avaliar quais medidas cabem no seu caso.</p>
+      </div>
+      <div class="dor-card rv">
+        <h3>Dúvidas sobre a aposentadoria</h3>
+        <p>Tempo de contribuição, idade e regras de transição: cada detalhe pode mudar o momento de se aposentar e o valor do benefício.</p>
+      </div>
+      <div class="dor-card rv">
+        <h3>Problemas no trabalho e no dia a dia</h3>
+        <p>Demissão, verbas não pagas, contratos e cobranças fazem parte da vida. Com orientação jurídica, você decide com segurança.</p>
+      </div>
+    </div>
+    <p class="dor-close rv">Entender o seu caso, com calma e clareza, é o primeiro passo para proteger os seus direitos.</p>
+  </div>
+</section>
+
+<!-- ÁREAS -->
+<section id="areas">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Atuação jurídica</p>
+      <h2>Áreas de <em>atuação</em></h2>
+      <p>Três frentes de trabalho para acompanhar você nas questões com o INSS, no emprego e na vida civil.</p>
+    </div>
+    <div class="rv">
+      <div class="area-row">
+        <span class="num">01</span>
+        <div>
+          <h3>Aposentadorias</h3>
+          <p>Orientação sobre aposentadoria por idade, por tempo de contribuição e outras modalidades, com análise do seu histórico de contribuições e do melhor momento para requerer.</p>
+        </div>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg></span>
+      </div>
+      <div class="area-row">
+        <span class="num">02</span>
+        <div>
+          <h3>Benefícios por incapacidade e BPC/LOAS</h3>
+          <p>Auxílio por incapacidade temporária, aposentadoria por invalidez e o Benefício de Prestação Continuada para idosos e pessoas com deficiência em situação de vulnerabilidade.</p>
+        </div>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg></span>
+      </div>
+      <div class="area-row">
+        <span class="num">03</span>
+        <div>
+          <h3>Revisões de benefícios</h3>
+          <p>Conferência do valor do benefício que você já recebe, para verificar se o cálculo do INSS está correto e se existem diferenças a serem reclamadas.</p>
+        </div>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h5M10 16h5"/></svg></span>
+      </div>
+      <div class="area-row">
+        <span class="num">04</span>
+        <div>
+          <h3>Direito Trabalhista</h3>
+          <p>Verbas rescisórias, horas extras, adicional de insalubridade, reconhecimento de vínculo de emprego e demais direitos de quem trabalha ou já trabalhou com carteira assinada.</p>
+        </div>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a3 3 0 0 1 6 0v2M3 13h18"/></svg></span>
+      </div>
+      <div class="area-row">
+        <span class="num">05</span>
+        <div>
+          <h3>Direito Cível</h3>
+          <p>Contratos, cobranças, indenizações por danos e outras questões do dia a dia que pedem orientação jurídica segura e bem fundamentada.</p>
+        </div>
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M8.5 21h7M12 6H5.5M12 6h6.5M5.5 6L3 12.5h5L5.5 6zM18.5 6L16 12.5h5L18.5 6zM2.8 12.5a2.7 2.7 0 0 0 5.4 0M15.8 12.5a2.7 2.7 0 0 0 5.4 0"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section class="sobre" id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="photo-zone rv">
+      <div class="arch"><img src="foto-vitoria.jpg" alt="Dra. Vitória Campos, advogada em Serra Talhada/PE"></div>
+      <div class="fcard c1"><small>Inscrição</small><b>OAB/PE 70.755</b></div>
+      <div class="fcard c2"><small>Base</small><b>Serra Talhada · PE</b></div>
+    </div>
+    <div class="rv">
+      <p class="eyebrow">Sobre</p>
+      <h2 style="margin:12px 0 18px">Conheça a Dra. Vitória</h2>
+      <p class="quem">“Prazer, sou Vitória Campos.”</p>
+      <p>Advogada inscrita na OAB/PE sob o n.º 70.755, com atuação em Serra Talhada/PE nas áreas previdenciária, trabalhista e cível.</p>
+      <p>Ninguém deveria enfrentar o INSS, um conflito no trabalho ou um problema jurídico sozinho. O meu trabalho é ouvir a sua história, analisar o seu caso com atenção e indicar o caminho com clareza, para você decidir bem informado.</p>
+      <div class="ficha">
+        <div class="fr"><span>Nome</span><span>Vitória Campos</span></div>
+        <div class="fr"><span>OAB</span><span>OAB/PE 70.755</span></div>
+        <div class="fr"><span>Áreas</span><span>Previdenciário, Trabalhista e Cível</span></div>
+        <div class="fr"><span>WhatsApp</span><span>(87) 99657-3744</span></div>
+        <div class="fr"><span>Instagram</span><span>@vitoria_rfcamposadv</span></div>
+        <div class="fr"><span>Atendimento</span><span>Pessoal, com a própria advogada. Presencial em Serra Talhada/PE e online para todo o Brasil</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section>
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Diferenciais</p>
+      <h2>Atendimento de verdade, <em>sem robôs</em></h2>
+    </div>
+    <div class="dif-grid">
+      <div class="dif rv">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></svg></span>
+        <h3>Atendimento pessoal</h3>
+        <p>Você fala diretamente com a Dra. Vitória, do primeiro contato à orientação final sobre o seu caso.</p>
+      </div>
+      <div class="dif rv">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l9 5-9 5-9-5 9-5z"/><path d="M3 13l9 5 9-5"/></svg></span>
+        <h3>Três frentes de atuação</h3>
+        <p>Previdenciário, trabalhista e cível num só lugar, sem precisar procurar vários profissionais.</p>
+      </div>
+      <div class="dif rv">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14.5v2.5"/></svg></span>
+        <h3>Sigilo profissional</h3>
+        <p>Tudo o que você compartilhar é tratado com confidencialidade, como manda o Estatuto da Advocacia.</p>
+      </div>
+      <div class="dif rv">
+        <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-8 8H4l2.3-2.9A8 8 0 1 1 21 12z"/><path d="M8.5 11h7M8.5 14h4"/></svg></span>
+        <h3>Clareza na orientação</h3>
+        <p>Explicações em linguagem simples, para você entender o seu caso e cada próximo passo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div class="sec-head rv">
+      <p class="eyebrow">Contato</p>
+      <h2>Vamos conversar sobre o <em>seu caso</em></h2>
+      <p>Escolha o canal que preferir ou preencha o formulário: a mensagem chega pronta no WhatsApp da Dra. Vitória.</p>
+    </div>
+    <div class="cont-grid">
+      <div class="rv">
+        <a class="chan" href="https://wa.me/5587996573744" target="_blank" rel="noopener">
+          <span class="ic"><svg><use href="#wa"/></svg></span>
+          <span><b>WhatsApp</b><small>(87) 99657-3744 · atendimento mediante agendamento</small></span>
+        </a>
+        <a class="chan" href="https://www.instagram.com/vitoria_rfcamposadv" target="_blank" rel="noopener">
+          <span class="ic"><svg class="ln" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg></span>
+          <span><b>Instagram</b><small>@vitoria_rfcamposadv · conteúdos e novidades da advocacia</small></span>
+        </a>
+        <a class="chan" href="#contato">
+          <span class="ic"><svg class="ln" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 21s-6.5-5.3-6.5-10.3A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.7C18.5 15.7 12 21 12 21z"/><circle cx="12" cy="10.5" r="2.3"/></svg></span>
+          <span><b>Serra Talhada · PE</b><small>Presencial em Serra Talhada e online para todo o Brasil</small></span>
+        </a>
+      </div>
+      <form id="cform" class="rv" novalidate>
+        <h3>Solicite uma análise do seu caso</h3>
+        <p class="fp">Preencha os campos e envie: a conversa abre no seu WhatsApp com a mensagem pronta.</p>
+        <div class="frow">
+          <div>
+            <label for="f-nome">Nome</label>
+            <input id="f-nome" name="nome" type="text" placeholder="Seu nome" required>
+          </div>
+          <div>
+            <label for="f-tel">Telefone</label>
+            <input id="f-tel" name="telefone" type="tel" placeholder="(87) 90000-0000">
+          </div>
+        </div>
+        <label for="f-assunto">Assunto</label>
+        <select id="f-assunto" name="assunto">
+          <option>Aposentadorias</option>
+          <option>Benefícios por incapacidade</option>
+          <option>BPC/LOAS</option>
+          <option>Revisão de benefício</option>
+          <option>Direito Trabalhista</option>
+          <option>Direito Cível</option>
+          <option>Outro</option>
+        </select>
+        <label for="f-msg">Mensagem (opcional)</label>
+        <textarea id="f-msg" name="mensagem" placeholder="Conte resumidamente o seu caso"></textarea>
+        <button class="btn gold" type="submit"><svg><use href="#wa"/></svg>Enviar pelo WhatsApp</button>
+        <p class="form-note">Ao enviar, você será direcionado ao WhatsApp. Nenhum dado fica guardado neste site.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <span class="bn">Vitória Campos</span><br>
+        <span class="bs">Advocacia · OAB/PE 70.755</span>
+        <p>Advocacia previdenciária, trabalhista e cível com atendimento pessoal em Serra Talhada/PE e online para todo o Brasil.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#areas">Áreas de atuação</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="https://wa.me/5587996573744" target="_blank" rel="noopener">WhatsApp (87) 99657-3744</a></li>
+          <li><a href="https://www.instagram.com/vitoria_rfcamposadv" target="_blank" rel="noopener">Instagram @vitoria_rfcamposadv</a></li>
+          <li>Serra Talhada · Pernambuco</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© 2026 Vitória Campos Advocacia. Todos os direitos reservados.</span>
+      <span>Política de privacidade: os dados enviados pelo formulário são usados apenas para responder ao seu contato.</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/5587996573744" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg><use href="#wa"/></svg></a>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'), mob=document.getElementById('mobnav');
+  burger.addEventListener('click',function(){
+    var open=mob.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mob.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){mob.classList.remove('open');burger.setAttribute('aria-expanded','false');});});
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target);}});},{threshold:.12});
+  document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+
+  document.getElementById('cform').addEventListener('submit',function(ev){
+    ev.preventDefault();
+    var nome=document.getElementById('f-nome').value.trim();
+    var tel=document.getElementById('f-tel').value.trim();
+    var assunto=document.getElementById('f-assunto').value;
+    var msg=document.getElementById('f-msg').value.trim();
+    var texto='Olá, Dra. Vitória. Meu nome é '+(nome||'...')+'.';
+    if(assunto)texto+='\nAssunto: '+assunto;
+    if(tel)texto+='\nTelefone: '+tel;
+    if(msg)texto+='\nMensagem: '+msg;
+    window.open('https://wa.me/5587996573744?text='+encodeURIComponent(texto),'_blank');
+  });
+})();
+</script>
+</body>
+</html>
